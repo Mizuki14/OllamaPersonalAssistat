@@ -12,5 +12,11 @@ Testing Environment
  - OS: Windows 11 Pro
 
 Purpose: I want to test Ollama LLM on local machine to create my personal assistant & library to record and store my life
+I want to test how far I can push the my current rig
 
-Eventually want to have my LLM rig to host larger LLM
+Eventually want to have my LLM rig to host larger LLM (Over 50B parameter models) 
+
+Software: 
+- Ollama
+- OpenWebUI
+- AnythingLLM 

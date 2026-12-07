@@ -1,5 +1,5 @@
 # OllamaPersonalAssistat
-Testing LLM on my desktop setup Ryzen 3700x + RTX2070 super + DDR4 8GB * 4
+Testing LLM on my desktop setup to help start my first LLM before upgrading the system
 
 
 Testing Environment

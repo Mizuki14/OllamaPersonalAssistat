@@ -1,2 +1,16 @@
 # OllamaPersonalAssistat
 Testing LLM on my desktop setup Ryzen 3700x + RTX2070 super + DDR4 8GB * 4
+
+
+Testing Environment
+ - CPU: Ryzen 3700x
+ - GPU: GeForce RTX 2070 super
+ - MB: Asus ROG STRIX B450-F GAMING
+ - RAM: Kingston Predator DDR4 8GB * 4 sticks
+ - SSD: Samsung 980 1TB M.2 NVMe 1TB + Crucial SATA 500GB
+ - PSU: Corsair RM Series RM750 750W Power Supply 80 Plus Gold
+ - OS: Windows 11 Pro
+
+Purpose: I want to test Ollama LLM on local machine to create my personal assistant & library to record and store my life
+
+Eventually want to have my LLM rig to host larger LLM

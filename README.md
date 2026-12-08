@@ -19,10 +19,11 @@ Eventually want to have my LLM rig to host larger LLM (Over 50B parameter models
 
 Software: 
 - Ollama
-- OpenWebUI
-- AnythingLLM 
+- OpenWebUI = https://docs.openwebui.com/
+- AnythingLLM = https://ollama.com/download
 
 
 1: Downloaded https://ollama.com/download/windows
 2: In CMD, ran _**ollama run qwen2.5:7b**_ to install
-3: 
+3: Downloaded OpenWebUI
+4: Connecting to Ollama via OpenWebUI

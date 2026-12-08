@@ -22,8 +22,9 @@ Software:
 - OpenWebUI = https://docs.openwebui.com/
 - AnythingLLM = https://ollama.com/download
 
-
+Setting up
 1: Downloaded https://ollama.com/download/windows
 2: In CMD, ran _**ollama run qwen2.5:7b**_ to install
 3: Downloaded OpenWebUI
 4: Connecting to Ollama via OpenWebUI
+5: In OpenWebUI -> Workspace -> Create a Model to create my personal mode. Then bottom left corner to select the model (In my case I named it J.A.R.V.I.S)

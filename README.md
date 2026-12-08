@@ -21,6 +21,8 @@ Software:
 - Ollama
 - OpenWebUI = https://docs.openwebui.com/
 - AnythingLLM = https://ollama.com/download
+- Tailscale (For accessing the model from smartphone)
+- 
 
 Setting up
 1: Downloaded https://ollama.com/download/windows

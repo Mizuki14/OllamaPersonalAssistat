@@ -11,6 +11,7 @@ Testing Environment
  - PSU: Corsair RM Series RM750 750W Power Supply 80 Plus Gold
  - OS: Windows 11 Pro
 
+
 Purpose: I want to test Ollama LLM on local machine to create my personal assistant & library to record and store my life
 I want to test how far I can push the my current rig
 
@@ -20,3 +21,8 @@ Software:
 - Ollama
 - OpenWebUI
 - AnythingLLM 
+
+
+1: Downloaded https://ollama.com/download/windows
+2: In CMD, ran _**ollama run qwen2.5:7b**_ to install
+3: 
